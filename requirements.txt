@@ -1,0 +1,5 @@
+flask
+google-adk
+supabase
+gunicorn
+python-dotenv
